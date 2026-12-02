@@ -496,7 +496,7 @@ pip uninstall sev_pytools
 
 ## Contributing
 
-Contributions are welcome! Please follow the contribution guidelines in the [TAS repository](https://github.com/TEE-Attestation/tas/blob/main/CONTRIBUTING.md).
+Contributions are welcome! Please follow the contribution guidelines in the [TAS repository](https://github.com/TEE-Attestation/tas/blob/main/CONTRIBUTING.md). Add a line for user-visible changes under `[Unreleased]` in [CHANGELOG.md](CHANGELOG.md); versions are bumped only in release PRs, as described in [RELEASING.md](RELEASING.md).
 
 ## Acknowledgments
 
